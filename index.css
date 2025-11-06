@@ -1,0 +1,64 @@
+body {
+    background-image: url("Background.jpg");
+    background-size: cover;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: bold;
+    text-align: center;
+    height: 100vh;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #165e74;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+h2 {
+    font-size: 50px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #165e74;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn {
+    background: #08b5d2;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+#increment-btn:hover {
+    background: #093343;
+}
+#save-btn {
+    background: #165e74;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+#save-btn:hover {
+    background: #093343;
+}
+#save-el {
+    color: #093343;
+    font-family: 'Courier New', Courier, monospace;
+}
+#container {
+    background-color: #ecfeff;
+    border-radius: 10px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+    border: 2px solid #093343;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 40px;
+    width: 400px;
+    max-height: 500px;
+}
